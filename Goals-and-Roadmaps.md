@@ -14,6 +14,8 @@ This milestone encompasses the functionality of the backend
    - each exercise needs to save reps, sets, and weight
 #### functionality:
 - registration, viewing your workouts (edit perms), add exercises to them (read-only)
+#### testing:
+- add testing functionality (postman)
 
 ### 0.2
 This milestone focuses on the generation of new workouts
