@@ -15,7 +15,7 @@ This milestone encompasses the functionality of the backend
 #### functionality:
 - registration, viewing your workouts (edit perms), add exercises to them (read-only)
 #### testing:
-- add testing functionality (postman)
+- add testing functionality (apirequestfactory)
 
 ### 0.2
 This milestone focuses on the generation of new workouts
