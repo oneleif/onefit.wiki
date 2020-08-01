@@ -16,6 +16,8 @@ This milestone encompasses the functionality of the backend
 - registration, viewing your workouts (edit perms), add exercises to them (read-only)
 #### testing:
 - add testing functionality (apirequestfactory)
+#### backend:
+- refactor to act as an api, and a react app frontend
 
 ### 0.2
 This milestone focuses on the generation of new workouts
