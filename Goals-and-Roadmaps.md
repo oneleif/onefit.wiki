@@ -12,8 +12,6 @@ This milestone encompasses the functionality of the backend
 - should have workouts, exercises, users
 - be able to save workouts as groups of exercises
    - each exercise needs to save reps, sets, and weight
-#### functionality:
-- registration, viewing your workouts (edit perms), add exercises to them (read-only)
 #### testing:
 - add testing functionality (apirequestfactory)
 #### backend:
@@ -22,9 +20,9 @@ This milestone encompasses the functionality of the backend
 ### 0.2
 This milestone focuses on the generation of new workouts
 #### workouts:
-- be able to create them, saves to 
-#### level design:
-- lay out an open world level design for collecting technology parts
+- be able to create them as 'templates; (curated)
+#### functionality:
+- registration, viewing your workouts (edit perms), add exercises to them (read-only)
 
 ### 0.3
 This milestone is all about the recommendations
