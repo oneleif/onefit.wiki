@@ -19,6 +19,6 @@ You can see our general direction and goals in the [goals and roadmap](https://g
 - Back on your local repository, now that the branch is deleted, make sure to `git checkout develop` to switch back to the main branch, then `git branch -d feature/NAME` (name of branch) then `git pull` to pull your changes that have been merged!
 ## There ya go! Thats the whole process!
 ### Experienced:
-Our main branch is develop, and you should branch from that. Our format for changes is `feature/NAME` where NAME is a suitable name for your changes. Pull requests require 2 reviewers, of which the main choices would be @yudjinn, @ambid17, or @0xLeif; make sure to assign yourself to the PR so we don't get competition.
+Our main branch is develop, and you should branch from that. Our format for changes is `feature/NAME` where NAME is a suitable name for your changes. Pull requests require 2 reviewers, of which the main choices would be @oneleif/yudjinn, @oneleif/ambid17, or @oneleif/0xLeif; make sure to assign yourself to the PR so we don't get competition.
 
 # Thanks for joining the community and contributing to oneFit!
