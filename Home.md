@@ -9,3 +9,4 @@ If you have any questions feel free to email us at: oneleifdev@gmail.com or thro
 
 ## Table of Contents
 - [Goals and Roadmaps](https://github.com/oneleif/onefit/wiki/Goals-and-Roadmaps)
+- [How to Contribute](https://github.com/oneleif/onefit/wiki/How-to-Contribute)
