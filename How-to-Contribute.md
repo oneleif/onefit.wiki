@@ -1,7 +1,7 @@
 # Contributing:
 First and foremost, your best bet is to join oneleif via the discord on the [Homepage](https://github.com/oneleif/onefit/wiki). From there, head over to the [issues](https://github.com/oneleif/onefit/issues) tab to see what needs to be worked on. If you feel comfortable doing something, assign yourself to it! 
 
-You can see our general direction and goals in the [goals and roadmap](github.com/oneleif/onefit/wiki/goals-and-roadmap) section.
+You can see our general direction and goals in the [goals and roadmap](https://github.com/oneleif/onefit/wiki/Goals-and-Roadmaps) section.
 
 ## Process:
 ### Beginners:
