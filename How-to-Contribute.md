@@ -10,7 +10,7 @@ Our main branch is develop, and you should branch from that. Our format for chan
 ### Beginners:
 1. Clone the repository on your machine
 2. Installation:
-- Get a secret key off djecrety.io and add it to your environment variables under 'ONEFIT_SECRET_KEY'
+- Get a secret key off djecrety.ir and add it to your environment variables under 'ONEFIT_SECRET_KEY'
     - This can be done in linux bad adding `export ONEFIT_SECRET_KEY=****` in your .bashrc, 
         where **** is the key from djecrety.io
 - Install python3 on your machine, and open up a terminal in the repository directory
