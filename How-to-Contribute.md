@@ -4,6 +4,9 @@ First and foremost, your best bet is to join oneleif via the discord on the [Hom
 You can see our general direction and goals in the [goals and roadmap](https://github.com/oneleif/onefit/wiki/Goals-and-Roadmaps) section.
 
 ## Process:
+### Experienced:
+Our main branch is develop, and you should branch from that. Our format for changes is `feature/NAME` where NAME is a suitable name for your changes. Pull requests require 2 reviewers, of which the main choices would be **@yudjinn**, **@ambid17**, or **@0xLeif**; make sure to assign yourself to the PR so we don't get competition. We recommend using a virtual environment using the requirements.txt in the repo. You will need to add a secret key to your environment variables under the name `ONEFIT_SECREY_KEY`
+
 ### Beginners:
 1. Clone the repository on your machine
 2. Installation:
@@ -29,7 +32,5 @@ You can see our general direction and goals in the [goals and roadmap](https://g
 6. Once the reviews are done, and any corrections have been made, click "Merge" then click "delete branch"
 - Back on your local repository, now that the branch is deleted, make sure to `git checkout develop` to switch back to the main branch, then `git branch -d feature/NAME` (name of branch) then `git pull` to pull your changes that have been merged!
 ## There ya go! That's the whole process!
-### Experienced:
-Our main branch is develop, and you should branch from that. Our format for changes is `feature/NAME` where NAME is a suitable name for your changes. Pull requests require 2 reviewers, of which the main choices would be **@yudjinn**, **@ambid17**, or **@0xLeif**; make sure to assign yourself to the PR so we don't get competition. We recommend using a virtual environment using the requirements.txt in the repo. You will need to add a secret key to your environment variables under the name `ONEFIT_SECREY_KEY`
 
 # Thanks for joining the community and contributing to ***oneFit***!
