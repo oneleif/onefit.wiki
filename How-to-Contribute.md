@@ -16,7 +16,7 @@ You can see our general direction and goals in the [goals and roadmap](https://g
     - This must be done everytime you use a new terminal; IDE's like VSCode will automatically source them for you
     - You can tell you're in a virtualenv because you will see `(.venv)` in the terminal line
 - Install dependencies: `pip install -r requirements.txt`
-### You should now be fully installed!
+** You should now be fully installed! **
 You can start the django project by navigating into the project directory and run `python3 manage.py runserver` which start the site; you can access it by navigating to `localhost:8000` in your browser.
 3. Pick an issue to address (or if you'd like to add something not tracked, feel free!) and create a branch to hold your proposed changes:
 `git checkout -b feature/NAME` where NAME is a suiting name for your changes
