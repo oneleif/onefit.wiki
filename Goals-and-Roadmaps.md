@@ -18,7 +18,7 @@ This milestone encompasses the functionality of the backend
 #### backend:
 - [X] refactor to act as an api, and a react app frontend
 
-### 0.2
+### 0.2 - MVP
 This milestone focuses on the generation of new workouts
 #### workouts:
 - [ ] be able to create them as 'templates; (curated)
@@ -26,6 +26,15 @@ This milestone focuses on the generation of new workouts
 - [ ] registration, viewing your workouts (edit perms), add exercises to them (read-only)
 
 ### 0.3
+This milestone starts work on the visuals of the site.
+#### Visuals:
+- [X] logo
+- [ ] landing page
+- [ ] workouts
+  - [ ] recommendations
+  - [ ] logging
+
+### 0.4 - Feature Update #1
 This milestone is all about the recommendations
 #### workouts:
 - [ ] be able to recommend a random workout based on tastes/interests
@@ -36,14 +45,6 @@ This milestone is all about the recommendations
    - if you're plateauing on weight, switch it up
    - if you are easily getting your reps, up the weight
 
-### 0.4 
-This milestone starts work on the visuals of the site.
-#### Visuals:
-- [ ] logo
-- [ ] landing page
-- [ ] workouts
-  - [ ] recommendations
-  - [ ] logging
 
 ## ⋮
 
