@@ -5,7 +5,7 @@ You can see our general direction and goals in the [goals and roadmap](https://g
 
 ## Process:
 ### Experienced:
-Our main branch is develop, and you should branch from that. Our format for changes is `feature/NAME` where NAME is a suitable name for your changes. Pull requests require 2 reviewers, of which the main choices would be **@yudjinn**, **@ambid17**, or **@0xLeif**; make sure to assign yourself to the PR so we don't get competition. We recommend using a virtual environment using the requirements.txt in the repo. You will need to add a secret key to your environment variables under the name `ONEFIT_SECREY_KEY`
+Our main branch is develop, and you should branch from that. Our format for changes is `feature/NAME` where NAME is a suitable name for your changes. Pull requests require 2 reviewers, of which the main choices would be **@yudjinn**, or **@0xLeif**; make sure to assign yourself to the PR so we don't get competition. We recommend using a virtual environment using the requirements.txt in the repo. You will need to add a secret key to your environment variables under the name `ONEFIT_SECREY_KEY`
 
 ### Beginners:
 1. Clone the repository on your machine
